@@ -62,10 +62,10 @@ The notebook generates the following diagnostic plots:
 ## Repository Structure
 
 ```text
-├── Classification-Pipeline-Iris-Wine-.ipynb   # Main Jupyter Notebook with full pipeline & plots
-├── requirements.txt                           # Python dependencies
-├── .gitignore                                 # Ignored temporary and environment files
-└── README.md                                  # Project documentation
+├── Multi-Class-Benhmark-Classification-Pipeline-Iris-Wine-.ipynb   # Main Jupyter Notebook with full pipeline & plots
+├── requirements.txt                                                # Python dependencies
+├── .gitignore                                                      # Ignored temporary and environment files
+└── README.md                                                       # Project documentation
 ```
 
 ---
@@ -74,8 +74,8 @@ The notebook generates the following diagnostic plots:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/<Kanishk00creator>/<Multi-Class-Benchmark-Classification-Pipeline-Iris-Wine-.ipynb>.git
+cd <Multi-Class-Benchmark-Classification-Pipeline-Iris-Wine-.ipynb>
 ```
 
 ### 2. Install Dependencies
